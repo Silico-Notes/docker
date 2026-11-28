@@ -1,0 +1,15 @@
+# Container archives and tarballs
+*.tar
+*.tar.gz
+*.tgz
+
+# Build and runtime logs
+*.log
+*.out
+*.err
+
+# System and editor files
+.DS_Store
+Thumbs.db
+*~
+*.swp

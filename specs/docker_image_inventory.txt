@@ -1,0 +1,11 @@
+﻿# Containerized Multi-Omics Bioinformatics Image Inventory & Specifications
+
+REPOSITORY TAG                 BASE IMAGE                   KEY TOOLS & LIBRARIES                     VERSION SPECIFICATIONS
+rnaseq/hisat2:latest           mambaorg/micromamba:1.5.8    hisat2, samtools, rseqc, seqtk            hisat2=2.2.1, samtools=1.20, rseqc=5.0.3
+rnaseq/stringtie:latest        mambaorg/micromamba:1.5.10   stringtie, python, prepDE                 stringtie=2.2.3, python=3.11
+rnaseq/kallisto:latest         mambaorg/micromamba:1.5.10   kallisto, python                          kallisto=0.51.1, python=3.11
+rnaseq/r_de:latest             mambaorg/micromamba:1.5.10   R, DESeq2, edgeR, limma, sva, tximport    r-base=4.3, Bioconductor 3.18/3.20
+rnaseq/r_enrichment:latest     rnaseq/r_de:latest           clusterProfiler, org.Hs.eg.db, DOSE       clusterProfiler, enrichplot, ggridges
+quay.io/biocontainers/fastqc   fastqc:0.12.1                FastQC, OpenJDK                           fastqc=0.12.1
+quay.io/biocontainers/trim-g*  trim-galore:0.6.10           Trim Galore, Cutadapt, FastQC             trim-galore=0.6.10, cutadapt=4.4
+quay.io/biocontainers/multiqc  multiqc:1.23                 MultiQC, Python                           multiqc=1.23

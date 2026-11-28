@@ -1,0 +1,11 @@
+ARG BASE_IMAGE=rnaseq/r_de:base
+FROM ${BASE_IMAGE}
+USER root
+RUN micromamba install -y -n base -c conda-forge -c bioconda \
+    bioconductor-clusterprofiler \
+    bioconductor-org.hs.eg.db \
+    bioconductor-enrichplot \
+    bioconductor-dose \
+    r-ggridges \
+    && micromamba clean -a -y
+USER 1000:1000
